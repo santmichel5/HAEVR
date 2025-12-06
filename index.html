@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Andrea</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffb6c1, #ffd6e8, #ffeef7);
+      background-size: 300% 300%;
+      animation: fondo 12s ease infinite;
+      font-family: "Georgia", serif;
+    }
+
+    @keyframes fondo {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .tarjeta {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 30px 40px;
+      max-width: 650px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(8px);
+      animation: aparecer 2s ease;
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #c2185b;
+      animation: latido 2s infinite ease-in-out;
+    }
+
+    @keyframes latido {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+      100% { transform: scale(1); }
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.5;
+      color: #333;
+      text-align: justify;
+    }
+
+    .firma {
+      text-align: right;
+      margin-top: 20px;
+      font-size: 16px;
+      opacity: 0.8;
+    }
+
+    .brillo {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .brillo span {
+      position: absolute;
+      font-size: 20px;
+      color: #ff4d6d;
+      animation: caer 6s linear infinite;
+      opacity: 0.9;
+    }
+
+    @keyframes caer {
+      0% { transform: translateY(-20px) scale(0.8); }
+      100% { transform: translateY(110vh) scale(1); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="brillo">
+  <span style="left:10%; animation-delay:0s;">❤</span>
+  <span style="left:25%; animation-delay:1.5s;">❤</span>
+  <span style="left:45%; animation-delay:0.5s;">❤</span>
+  <span style="left:65%; animation-delay:2s;">❤</span>
+  <span style="left:80%; animation-delay:3s;">❤</span>
+</div>
+
+  <div class="tarjeta">
+    <h1>Para Andrea</h1>
+    <p>
+      Andrea…<br><br>
+      A casi finales de este año, un sentimiento hermoso comenzó a formarse dentro de mí,<br>
+      algo que no se planea, algo que simplemente nace,<br>
+      porque al mirarte de verdad comprendí la gran y hermosa persona que eres.<br><br>
+      Cada día que te conozco un poco más,
+      descubro nuevas razones para sentir lo que siento.<br>
+      Lo que nace en mí cuando pienso en ti es amor puro,
+      un amor sincero que no conoce máscaras ni condiciones.<br><br>
+      Sí, hay miedos… porque lo que pasamos marcó algo en mí,<br>
+      pero aun así, mi corazón sigue eligiéndote sin dudar.<br><br>
+      Y si me lo permites,
+      quiero tratarte como la princesa que eres,
+      como mereces ser tratada:<br>
+      con respeto, con cariño, con ternura, con verdad<br>
+      y con la confianza absoluta en todos los aspectos,<br>
+      porque tú mereces sentirse segura, valorada y amada.<br><br>
+      Porque te quiero con el alma, Andrea.
+      Porque tú eres la paz que no sabía que necesitaba.<br><br>
+      Y si estás de acuerdo, si me das la oportunidad,<br>
+      deseo con todo el alma escribir un futuro a tu lado.
+    </p>
+
+    <p class="firma">— Con todo mi corazón</p>
+  </div>
+</body>
+</html>
